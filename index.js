@@ -42,11 +42,11 @@ function ITSDbuttonclicked(){
 	if(ITSDmoreless){
 		document.getElementById("ITSD-ml").innerHTML = "Trained as a first-line support operator, using deductive problem-solving skills and a wide range of online resources to resolve technical tickets. Applied strong communication skills to work with users in diagnosing issues and collaborated with colleagues to develop effective solutions.";
 		document.getElementById("ITSD-ml-button").innerHTML = "Read Less";
-		XORmoreless = false;
+		ITSDmoreless = false;
 	} else {
 	    document.getElementById("ITSD-ml").innerHTML = "";
 	    document.getElementById("ITSD-ml-button").innerHTML = "Read More";
-	    XORmoreless = true;
+	    ITSDmoreless = true;
   }
 }
 
